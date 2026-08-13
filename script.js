@@ -2,26 +2,23 @@ let textInputArray = [
   "It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English. Many desktop publishing packages and web page editors now use Lorem Ipsum as their default model text, and a search for 'lorem ipsum' will uncover many web sites still in their infancy. Various versions have evolved over the years, sometimes by accident, sometimes on purpose (injected humour and the like).",
 ];
 
-let arraySplit = textInputArray[0].split(' ');
+let arraySplit = textInputArray[0].split(" ");
 
 // console.log(arraySplit);
 
+let wordInput = "is";
+
 for (item of arraySplit) {
-  let word = String(item);
+  let word = String(item).toLowerCase();
 
   emptyArray = [];
 
-  emptyArray.push(item);
+  emptyArray.push(word[item]);
 
   // console.log(emptyArray);
 
-  let wordInput = 'is';
-
-  if (item in emptyArray == wordInput) {
-    console.log('The word' + wordInput + 'appears in the array');
-  } else console.log("The word doesn't appear in the array");
+  emptyArray == "is";
+  console.log(`The word ${wordInput} appears in the array`);
 }
 
-document.getElementById('textInput');
-
-let word = 'it';
+// let word = "it";
